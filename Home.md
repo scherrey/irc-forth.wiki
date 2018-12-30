@@ -12,6 +12,7 @@
 
 ## Default Assumptions (can be easily changed)
 1. Branching will be absolute addressed 0branch.
+2. Threading models are implementation dependent (perhaps one day a parameter for a Variant). This means low level compile words are likely to be implementation dependent until the standard gets a lot more real-world experience.
 
 
 ## Open Questions
