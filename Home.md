@@ -9,6 +9,8 @@
 1. The fundamental standard will define/target a proposed forth processor which cannot be assumed to be of Von Neuman architecture.
 2. There will be standard "Architecture Variants" for implementation targets.
 3. Code is assumed portable across identical variants only.
+4. There are, at least, two stacks. Data Stack and Return Stack. Their size is the natural word size for the Architecture Variant. 
+5. Floating point is not part of the core standard.
 
 
 ## Default Assumptions (can be easily changed)
