@@ -18,7 +18,7 @@
 1. How to handle endianess? Is this part of an Architecture Variant or can we require endian-neutral code as a requirement?
 
 ## Participants
-* github: scherrey  freenode: proteusguy name: Benjamin Scherrey
+* github: [scherrey](https://github.com/scherrey)  freenode: proteusguy name: Benjamin Scherrey
 
 ## History
 * Initial conversation starting this in #freenode #forth is at ["20:11:45 \<tabemann\> I personally would support a minimal core standard for Forth, without all the ANS crap"](http://bespin.org/~nef/logs/forth/18.12.29)
