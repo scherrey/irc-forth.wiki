@@ -18,6 +18,7 @@
 1. Branching will be absolute addressed 0branch.
 2. Threading models are implementation dependent (perhaps one day a parameter for a Variant). This means low level compile words are likely to be implementation dependent until the standard gets a lot more real-world experience.
 3. Double cell operations are included in the core standard. (Move this to the standard word list eventually.)
+4. Serial-like I/O is included in the core standard. A minimal Block I/O PROBABLY will be (but let's be actively looking for counter examples).
 
 
 ## Open Questions
