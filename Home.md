@@ -1,0 +1,21 @@
+# #forth irc
+## This is a proposed "defacto" standard for the #forth freenode irc channel.
+
+## Driving Principles
+1. Working code speaks loudest. 
+
+## Decisions
+1. The fundamental standard will define/target a proposed forth processor which cannot be assumed to be of Von Neuman architecture.
+2. There will be standard "Architecture Variants" for implementation targets.
+3. Code is assumed portable across identical variants only.
+
+
+## Default Assumptions (can be easily changed)
+1. Branching will be absolute addressed 0branch.
+
+
+## Open Questions
+1. How to handle endianess? Is this part of an Architecture Variant or can we require endian-neutral code as a requirement?
+
+## Participants
+* github: scherrey  freenode: proteusguy name: Benjamin Scherrey
