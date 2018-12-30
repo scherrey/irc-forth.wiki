@@ -3,7 +3,8 @@
 
 ## Driving Principles
 1. Working code speaks loudest. 
-2. Standards are freaking hard. Proceed with caution and lowered expectations are better than premature standardization.
+2. Standards are freaking hard. Proceed with caution. Lowered expectations are better than premature standardization.
+3. All complexity must justify itself and then justify itself again.
 
 ## Decisions
 1. The fundamental standard will define/target a proposed forth processor which cannot be assumed to be of Von Neuman architecture.
