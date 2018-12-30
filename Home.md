@@ -21,4 +21,4 @@
 * github: scherrey  freenode: proteusguy name: Benjamin Scherrey
 
 ## History
-* Initial conversation starting this in #freenode #forth is at [20:11:45 <tabemann> I personally would support a minimal core standard for Forth, without all the ANS crap](http://bespin.org/~nef/logs/forth/18.12.29)
+* Initial conversation starting this in #freenode #forth is at ["20:11:45 \<tabemann\> I personally would support a minimal core standard for Forth, without all the ANS crap"](http://bespin.org/~nef/logs/forth/18.12.29)
