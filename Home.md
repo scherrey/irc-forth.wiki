@@ -24,6 +24,9 @@
 ## Open Questions
 1. How to handle endianess? Is this part of an Architecture Variant or can we require endian-neutral code as a requirement?
 
+## Other Content of Note
+Charles Childers has [example primitives](https://forthworks.com/share/46aa51bace9aefa1f22b94417dbc5b0f) for various forth processors.
+
 ## Participants
 * github: [scherrey](https://github.com/scherrey)  freenode: proteusguy name: Benjamin Scherrey
 
